@@ -1,3 +1,4 @@
+import {Menu} from "@/components/Menu";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -13,11 +14,7 @@ export function Header() {
                     priority
                     />
             </Link>
-            <nav className="flex gap-6 text-white/80">
-                <Link href="/">Home Page</Link>
-                <Link href="/">Explore</Link>
-                <Link href="/">Profile</Link>
-            </nav>
+            <Menu />
         </header>
     )
 }
