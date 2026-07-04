@@ -1,7 +1,13 @@
+import {ProfileFake} from "@/app/(public)/profile-fake/ProfileFake";
+import type {Metadata} from "next";
+
+export const metadata: Metadata = {
+    title: 'ProfileFake'
+}
+
 export default function Profile() {
+
     return (
-        <div className="min-h-screen flex justify-center px-4 py-8">
-            Profile
-        </div>
+       <ProfileFake/>
     );
 }
